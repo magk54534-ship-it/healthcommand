@@ -1,0 +1,33 @@
+{
+  "authors": [
+    "?"
+  ],
+  "depends": {
+    "cloth-config": "*",
+    "fabricloader": ">=0.20.1",
+    "java": ">=25",
+    "minecraft": "~26.3"
+  },
+  "description": "체력이 정해둔 값 아래로 떨어지면 명령어를 자동으로 쳐주는 모드. Mod Menu에서 기준이랑 명령어 바꿀 수 있음.",
+  "entrypoints": {
+    "client": [
+      "com.healthcommand.HealthCommandClient"
+    ],
+    "modmenu": [
+      "com.healthcommand.ModMenuIntegration"
+    ]
+  },
+  "environment": "client",
+  "id": "healthcommand",
+  "license": "MIT",
+  "mixins": [
+    "healthcommand.mixins.json"
+  ],
+  "name": "Health Command",
+  "schemaVersion": 1,
+  "suggests": {
+    "modmenu": "*"
+  },
+  "version": "1.0.0+26.3",
+  "icon": "assets/healthcommand/icon.png"
+}
